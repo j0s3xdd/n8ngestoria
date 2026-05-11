@@ -1,0 +1,10 @@
+# Variables de entorno para configurar en Railway
+# Ve a tu servicio en Railway → Variables → y añade estas:
+
+N8N_BASIC_AUTH_ACTIVE=true
+N8N_BASIC_AUTH_USER=admin
+N8N_BASIC_AUTH_PASSWORD=pon_tu_password_aqui
+WEBHOOK_URL=https://TU-APP.up.railway.app
+N8N_HOST=0.0.0.0
+N8N_PORT=5678
+N8N_PROTOCOL=https
